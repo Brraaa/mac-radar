@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-11-30T22:03:34.363Z",
+  "lastScan": "2026-11-30T22:22:49.095Z",
   "summary": "1 offre dans le budget",
   "budget": 2600,
   "minRam": 24,
@@ -18,7 +18,7 @@
     },
     "Revendeurs": {
       "ok": true,
-      "count": 17
+      "count": 0
     }
   },
   "deals": [
@@ -351,7 +351,7 @@
       "checkedAt": "2026-11-30T22:03:34.363Z",
       "lastSeen": "2026-11-30T22:03:34.363Z",
       "note": null,
-      "prevStatus": "to_verify"
+      "prevStatus": "expired"
     },
     {
       "id": "apple-reconditionne-m4pro-16-24-512go-2499",
@@ -377,9 +377,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-24T22:44:37.679Z",
-      "checkedAt": "2026-11-30T22:03:34.363Z",
-      "lastSeen": "2026-11-30T22:03:34.363Z",
-      "verifiedAt": "2026-11-30T22:03:34.363Z",
+      "checkedAt": "2026-11-30T22:22:49.095Z",
+      "lastSeen": "2026-11-30T22:22:49.095Z",
+      "verifiedAt": "2026-11-30T22:22:49.095Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
