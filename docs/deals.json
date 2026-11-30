@@ -1,12 +1,12 @@
 {
-  "lastScan": "2026-11-30T15:59:03.876Z",
+  "lastScan": "2026-11-30T16:18:11.871Z",
   "summary": "1 offre dans le budget",
   "budget": 2600,
   "minRam": 24,
   "sources": {
     "Apple Reconditionné": {
       "ok": true,
-      "count": 25
+      "count": 23
     },
     "Dealabs": {
       "ok": true,
@@ -74,8 +74,8 @@
       "temperature": null,
       "note": null,
       "foundAt": "2026-11-23T14:55:13.773Z",
-      "checkedAt": "2026-11-30T15:59:03.876Z",
-      "lastSeen": "2026-11-30T15:59:03.876Z",
+      "checkedAt": "2026-11-30T16:18:11.871Z",
+      "lastSeen": "2026-11-30T16:18:11.871Z",
       "ramInferred": false,
       "merchantUrl": "https://www.ldlc.com/fiche/PB00729170.html",
       "listingInStock": true,
@@ -262,8 +262,8 @@
       "temperature": null,
       "note": null,
       "foundAt": "2026-11-23T14:59:29.130Z",
-      "checkedAt": "2026-11-30T15:59:03.876Z",
-      "lastSeen": "2026-11-30T15:59:03.876Z",
+      "checkedAt": "2026-11-30T16:18:11.871Z",
+      "lastSeen": "2026-11-30T16:18:11.871Z",
       "ramInferred": false,
       "merchantUrl": "https://www.fnac.com/Apple-MacBook-Pro-14-1-To-SSD-24-Go-RAM-Puce-M5-Pro-CPU-15-coeurs-GPU-16-coeurs-Noir-sideral/a21322761/w-4",
       "listingInStock": true,
@@ -338,7 +338,7 @@
       "oldPrice": null,
       "merchant": "Fnac",
       "condition": "neuf",
-      "status": "expired",
+      "status": "to_verify",
       "url": "https://www.fnac.com/Apple-MacBook-Pro-16-512-Go-SSD-24-Go-RAM-Puce-M4-Pro-CPU-14-Coeurs-GPU-20-Coeurs-Argent/a20616289/w-4",
       "sourceUrl": "https://www.fnac.com/SearchResult/ResultList.aspx?Search=macbook+pro+m4+pro",
       "source": "Fnac",
@@ -348,8 +348,8 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-11-23T15:15:40.794Z",
-      "checkedAt": "2026-11-30T15:59:03.876Z",
-      "lastSeen": "2026-11-30T15:59:03.876Z",
+      "checkedAt": "2026-11-30T16:18:11.871Z",
+      "lastSeen": "2026-11-30T16:18:11.871Z",
       "note": null,
       "prevStatus": "expired"
     },
@@ -377,9 +377,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-24T22:44:37.679Z",
-      "checkedAt": "2026-11-30T15:59:03.876Z",
-      "lastSeen": "2026-11-30T15:59:03.876Z",
-      "verifiedAt": "2026-11-30T15:59:03.876Z",
+      "checkedAt": "2026-11-30T16:18:11.871Z",
+      "lastSeen": "2026-11-30T16:18:11.871Z",
+      "verifiedAt": "2026-11-30T16:18:11.871Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
@@ -489,7 +489,7 @@
       "oldPrice": 2889,
       "merchant": "Apple Reconditionné",
       "condition": "reco-apple",
-      "status": "active",
+      "status": "expired",
       "url": "https://www.apple.com/fr/shop/product/fgea4f/a/MacBook-Pro-16-pouces-reconditionn%C3%A9-avec-puce-Apple-M5-Pro-CPU-18-c%C5%93urs-et-GPU-20-c%C5%93urs-Noir-sid%C3%A9ral",
       "sourceUrl": "https://www.apple.com/fr/shop/refurbished/mac/macbook-pro",
       "source": "Apple Reconditionné",
@@ -499,11 +499,11 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-26T18:20:21.799Z",
-      "checkedAt": "2026-11-30T15:59:03.876Z",
+      "checkedAt": "2026-11-30T16:18:11.871Z",
       "lastSeen": "2026-11-30T15:59:03.876Z",
       "verifiedAt": "2026-11-30T15:59:03.876Z",
-      "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
-      "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
+      "verifyNote": "N'est plus en vente sur l'Apple Store.",
+      "note": "N'est plus en vente sur l'Apple Store.",
       "prevStatus": "active"
     }
   ]
