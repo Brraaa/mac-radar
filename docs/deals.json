@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-01T17:52:22.882Z",
+  "lastScan": "2026-12-01T18:11:36.902Z",
   "summary": "2 offres dans le budget",
   "budget": 2600,
   "minRam": 24,
@@ -18,7 +18,7 @@
     },
     "Revendeurs": {
       "ok": true,
-      "count": 50
+      "count": 31
     }
   },
   "deals": [
@@ -74,8 +74,8 @@
       "temperature": null,
       "note": null,
       "foundAt": "2026-11-23T14:55:13.773Z",
-      "checkedAt": "2026-12-01T17:52:22.882Z",
-      "lastSeen": "2026-12-01T17:52:22.882Z",
+      "checkedAt": "2026-12-01T18:11:36.902Z",
+      "lastSeen": "2026-12-01T18:11:36.902Z",
       "ramInferred": false,
       "merchantUrl": "https://www.ldlc.com/fiche/PB00729170.html",
       "listingInStock": true,
@@ -377,9 +377,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-24T22:44:37.679Z",
-      "checkedAt": "2026-12-01T17:52:22.882Z",
-      "lastSeen": "2026-12-01T17:52:22.882Z",
-      "verifiedAt": "2026-12-01T17:52:22.882Z",
+      "checkedAt": "2026-12-01T18:11:36.902Z",
+      "lastSeen": "2026-12-01T18:11:36.902Z",
+      "verifiedAt": "2026-12-01T18:11:36.902Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
@@ -560,9 +560,9 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-12-01T15:57:03.631Z",
-      "checkedAt": "2026-12-01T17:52:22.882Z",
-      "lastSeen": "2026-12-01T17:52:22.882Z",
-      "verifiedAt": "2026-12-01T17:52:22.882Z",
+      "checkedAt": "2026-12-01T18:11:36.902Z",
+      "lastSeen": "2026-12-01T18:11:36.902Z",
+      "verifiedAt": "2026-12-01T18:11:36.902Z",
       "verifiedUrl": "https://www.ldlc.com/fiche/PB00742461.html",
       "verifyNote": "Vérifié en stock (fiche produit) à 2 479 €.",
       "note": "Vérifié en stock (fiche produit) à 2 479 €."
