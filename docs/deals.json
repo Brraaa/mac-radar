@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-01T03:29:25.768Z",
+  "lastScan": "2026-12-01T03:48:37.536Z",
   "summary": "1 offre dans le budget",
   "budget": 2600,
   "minRam": 24,
@@ -74,8 +74,8 @@
       "temperature": null,
       "note": null,
       "foundAt": "2026-11-23T14:55:13.773Z",
-      "checkedAt": "2026-12-01T03:29:25.768Z",
-      "lastSeen": "2026-12-01T03:29:25.768Z",
+      "checkedAt": "2026-12-01T03:48:37.536Z",
+      "lastSeen": "2026-12-01T03:48:37.536Z",
       "ramInferred": false,
       "merchantUrl": "https://www.ldlc.com/fiche/PB00729170.html",
       "listingInStock": true,
@@ -338,7 +338,7 @@
       "oldPrice": null,
       "merchant": "Fnac",
       "condition": "neuf",
-      "status": "to_verify",
+      "status": "expired",
       "url": "https://www.fnac.com/Apple-MacBook-Pro-16-512-Go-SSD-24-Go-RAM-Puce-M4-Pro-CPU-14-Coeurs-GPU-20-Coeurs-Argent/a20616289/w-4",
       "sourceUrl": "https://www.fnac.com/SearchResult/ResultList.aspx?Search=macbook+pro+m4+pro",
       "source": "Fnac",
@@ -348,8 +348,8 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-11-23T15:15:40.794Z",
-      "checkedAt": "2026-12-01T03:29:25.768Z",
-      "lastSeen": "2026-12-01T03:29:25.768Z",
+      "checkedAt": "2026-12-01T03:48:37.536Z",
+      "lastSeen": "2026-12-01T03:48:37.536Z",
       "note": null,
       "prevStatus": "to_verify"
     },
@@ -377,9 +377,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-24T22:44:37.679Z",
-      "checkedAt": "2026-12-01T03:29:25.768Z",
-      "lastSeen": "2026-12-01T03:29:25.768Z",
-      "verifiedAt": "2026-12-01T03:29:25.768Z",
+      "checkedAt": "2026-12-01T03:48:37.536Z",
+      "lastSeen": "2026-12-01T03:48:37.536Z",
+      "verifiedAt": "2026-12-01T03:48:37.536Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
@@ -531,8 +531,8 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-11-30T23:01:09.733Z",
-      "checkedAt": "2026-12-01T03:29:25.768Z",
-      "lastSeen": "2026-12-01T03:29:25.768Z",
+      "checkedAt": "2026-12-01T03:48:37.536Z",
+      "lastSeen": "2026-12-01T03:48:37.536Z",
       "note": null
     }
   ]
