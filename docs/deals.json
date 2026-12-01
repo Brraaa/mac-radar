@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-01T08:55:16.838Z",
+  "lastScan": "2026-12-01T09:14:23.326Z",
   "summary": "1 offre dans le budget",
   "budget": 2600,
   "minRam": 24,
@@ -74,8 +74,8 @@
       "temperature": null,
       "note": null,
       "foundAt": "2026-11-23T14:55:13.773Z",
-      "checkedAt": "2026-12-01T08:55:16.838Z",
-      "lastSeen": "2026-12-01T08:55:16.838Z",
+      "checkedAt": "2026-12-01T09:14:23.326Z",
+      "lastSeen": "2026-12-01T09:14:23.326Z",
       "ramInferred": false,
       "merchantUrl": "https://www.ldlc.com/fiche/PB00729170.html",
       "listingInStock": true,
@@ -348,8 +348,8 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-11-23T15:15:40.794Z",
-      "checkedAt": "2026-12-01T08:55:16.838Z",
-      "lastSeen": "2026-12-01T08:55:16.838Z",
+      "checkedAt": "2026-12-01T09:14:23.326Z",
+      "lastSeen": "2026-12-01T09:14:23.326Z",
       "note": null,
       "prevStatus": "expired"
     },
@@ -377,9 +377,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-24T22:44:37.679Z",
-      "checkedAt": "2026-12-01T08:55:16.838Z",
-      "lastSeen": "2026-12-01T08:55:16.838Z",
-      "verifiedAt": "2026-12-01T08:55:16.838Z",
+      "checkedAt": "2026-12-01T09:14:23.326Z",
+      "lastSeen": "2026-12-01T09:14:23.326Z",
+      "verifiedAt": "2026-12-01T09:14:23.326Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
@@ -531,8 +531,8 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-11-30T23:01:09.733Z",
-      "checkedAt": "2026-12-01T08:55:16.838Z",
-      "lastSeen": "2026-12-01T08:55:16.838Z",
+      "checkedAt": "2026-12-01T09:14:23.326Z",
+      "lastSeen": "2026-12-01T09:14:23.326Z",
       "note": null
     }
   ]
