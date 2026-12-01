@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-01T04:26:56.066Z",
+  "lastScan": "2026-12-01T04:46:07.981Z",
   "summary": "1 offre dans le budget",
   "budget": 2600,
   "minRam": 24,
@@ -18,7 +18,7 @@
     },
     "Revendeurs": {
       "ok": true,
-      "count": 48
+      "count": 30
     }
   },
   "deals": [
@@ -74,8 +74,8 @@
       "temperature": null,
       "note": null,
       "foundAt": "2026-11-23T14:55:13.773Z",
-      "checkedAt": "2026-12-01T04:26:56.066Z",
-      "lastSeen": "2026-12-01T04:26:56.066Z",
+      "checkedAt": "2026-12-01T04:46:07.981Z",
+      "lastSeen": "2026-12-01T04:46:07.981Z",
       "ramInferred": false,
       "merchantUrl": "https://www.ldlc.com/fiche/PB00729170.html",
       "listingInStock": true,
@@ -377,9 +377,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-24T22:44:37.679Z",
-      "checkedAt": "2026-12-01T04:26:56.066Z",
-      "lastSeen": "2026-12-01T04:26:56.066Z",
-      "verifiedAt": "2026-12-01T04:26:56.066Z",
+      "checkedAt": "2026-12-01T04:46:07.981Z",
+      "lastSeen": "2026-12-01T04:46:07.981Z",
+      "verifiedAt": "2026-12-01T04:46:07.981Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
