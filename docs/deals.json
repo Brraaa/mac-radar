@@ -1,12 +1,12 @@
 {
-  "lastScan": "2026-12-02T15:35:56.774Z",
+  "lastScan": "2026-12-02T15:55:06.251Z",
   "summary": "2 offres dans le budget",
   "budget": 2600,
   "minRam": 24,
   "sources": {
     "Apple Reconditionné": {
       "ok": true,
-      "count": 29
+      "count": 27
     },
     "Dealabs": {
       "ok": true,
@@ -74,8 +74,8 @@
       "temperature": null,
       "note": null,
       "foundAt": "2026-11-23T14:55:13.773Z",
-      "checkedAt": "2026-12-02T15:35:56.774Z",
-      "lastSeen": "2026-12-02T15:35:56.774Z",
+      "checkedAt": "2026-12-02T15:55:06.251Z",
+      "lastSeen": "2026-12-02T15:55:06.251Z",
       "ramInferred": false,
       "merchantUrl": "https://www.ldlc.com/fiche/PB00729170.html",
       "listingInStock": true,
@@ -348,10 +348,10 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-11-23T15:15:40.794Z",
-      "checkedAt": "2026-12-02T15:35:56.774Z",
-      "lastSeen": "2026-12-02T15:35:56.774Z",
+      "checkedAt": "2026-12-02T15:55:06.251Z",
+      "lastSeen": "2026-12-02T15:55:06.251Z",
       "note": null,
-      "prevStatus": "to_verify"
+      "prevStatus": "expired"
     },
     {
       "id": "apple-reconditionne-m4pro-16-24-512go-2499",
@@ -377,9 +377,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-24T22:44:37.679Z",
-      "checkedAt": "2026-12-02T15:35:56.774Z",
-      "lastSeen": "2026-12-02T15:35:56.774Z",
-      "verifiedAt": "2026-12-02T15:35:56.774Z",
+      "checkedAt": "2026-12-02T15:55:06.251Z",
+      "lastSeen": "2026-12-02T15:55:06.251Z",
+      "verifiedAt": "2026-12-02T15:55:06.251Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
@@ -531,8 +531,8 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-11-30T23:01:09.733Z",
-      "checkedAt": "2026-12-02T15:35:56.774Z",
-      "lastSeen": "2026-12-02T15:35:56.774Z",
+      "checkedAt": "2026-12-02T15:55:06.251Z",
+      "lastSeen": "2026-12-02T15:55:06.251Z",
       "note": null
     },
     {
@@ -560,7 +560,7 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-12-01T15:57:03.631Z",
-      "checkedAt": "2026-12-02T15:35:56.774Z",
+      "checkedAt": "2026-12-02T15:55:06.251Z",
       "lastSeen": "2026-12-01T20:06:42.007Z",
       "verifiedAt": "2026-12-02T14:38:24.435Z",
       "verifiedUrl": "https://www.ldlc.com/fiche/PB00742461.html",
@@ -592,7 +592,7 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-12-01T20:25:52.345Z",
-      "checkedAt": "2026-12-02T15:35:56.774Z",
+      "checkedAt": "2026-12-02T15:55:06.251Z",
       "lastSeen": "2026-12-01T20:25:52.345Z",
       "verifiedAt": "2026-12-02T14:38:24.435Z",
       "verifiedUrl": "https://www.ldlc.com/fiche/PB00742461.html",
@@ -624,7 +624,7 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-12-01T20:45:02.144Z",
-      "checkedAt": "2026-12-02T15:35:56.774Z",
+      "checkedAt": "2026-12-02T15:55:06.251Z",
       "lastSeen": "2026-12-02T09:50:41.344Z",
       "verifiedAt": "2026-12-02T14:38:24.435Z",
       "verifiedUrl": "https://www.ldlc.com/fiche/PB00742461.html",
@@ -687,9 +687,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-12-01T21:23:31.348Z",
-      "checkedAt": "2026-12-02T15:35:56.774Z",
-      "lastSeen": "2026-12-02T15:35:56.774Z",
-      "verifiedAt": "2026-12-02T15:35:56.774Z",
+      "checkedAt": "2026-12-02T15:55:06.251Z",
+      "lastSeen": "2026-12-02T15:55:06.251Z",
+      "verifiedAt": "2026-12-02T15:55:06.251Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan."
     },
@@ -725,7 +725,7 @@
       "note": "N'est plus en vente sur l'Apple Store."
     },
     {
-      "prevStatus": "active",
+      "prevStatus": "expired",
       "id": "apple-reconditionne-m5pro-14-24-1to-2789",
       "chip": "M5 Pro",
       "gen": "M5",
@@ -780,7 +780,7 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-12-02T10:09:52.104Z",
-      "checkedAt": "2026-12-02T15:35:56.774Z",
+      "checkedAt": "2026-12-02T15:55:06.251Z",
       "lastSeen": "2026-12-02T14:19:11.328Z",
       "verifiedAt": "2026-12-02T14:38:24.435Z",
       "verifiedUrl": "https://www.ldlc.com/fiche/PB00742461.html",
@@ -812,7 +812,7 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-12-02T14:38:24.435Z",
-      "checkedAt": "2026-12-02T15:35:56.774Z",
+      "checkedAt": "2026-12-02T15:55:06.251Z",
       "lastSeen": "2026-12-02T14:38:24.435Z",
       "verifiedAt": "2026-12-02T14:38:24.435Z",
       "verifiedUrl": "https://www.ldlc.com/fiche/PB00742461.html",
