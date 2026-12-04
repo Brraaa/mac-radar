@@ -1,12 +1,12 @@
 {
-  "lastScan": "2026-12-04T09:30:19.307Z",
+  "lastScan": "2026-12-04T09:49:28.281Z",
   "summary": "6 offres dans le budget",
   "budget": 2600,
   "minRam": 24,
   "sources": {
     "Apple Reconditionné": {
       "ok": true,
-      "count": 49
+      "count": 48
     },
     "Dealabs": {
       "ok": true,
@@ -18,7 +18,7 @@
     },
     "Revendeurs": {
       "ok": true,
-      "count": 49
+      "count": 21
     }
   },
   "deals": [
@@ -43,13 +43,13 @@
       "temperature": null,
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "foundAt": "2026-11-23T14:55:13.773Z",
-      "checkedAt": "2026-12-04T09:30:19.307Z",
-      "lastSeen": "2026-12-04T09:30:19.307Z",
+      "checkedAt": "2026-12-04T09:49:28.281Z",
+      "lastSeen": "2026-12-04T09:49:28.281Z",
       "ramInferred": false,
       "merchantUrl": null,
       "listingInStock": false,
       "fromRetailer": false,
-      "verifiedAt": "2026-12-04T09:30:19.307Z",
+      "verifiedAt": "2026-12-04T09:49:28.281Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
     },
@@ -348,8 +348,8 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-11-23T15:15:40.794Z",
-      "checkedAt": "2026-12-04T09:30:19.307Z",
-      "lastSeen": "2026-12-04T09:30:19.307Z",
+      "checkedAt": "2026-12-04T09:49:28.281Z",
+      "lastSeen": "2026-12-04T09:49:28.281Z",
       "note": null,
       "prevStatus": "expired"
     },
@@ -377,9 +377,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-24T22:44:37.679Z",
-      "checkedAt": "2026-12-04T09:30:19.307Z",
-      "lastSeen": "2026-12-04T09:30:19.307Z",
-      "verifiedAt": "2026-12-04T09:30:19.307Z",
+      "checkedAt": "2026-12-04T09:49:28.281Z",
+      "lastSeen": "2026-12-04T09:49:28.281Z",
+      "verifiedAt": "2026-12-04T09:49:28.281Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
@@ -468,9 +468,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-26T18:20:21.799Z",
-      "checkedAt": "2026-12-04T09:30:19.307Z",
-      "lastSeen": "2026-12-04T09:30:19.307Z",
-      "verifiedAt": "2026-12-04T09:30:19.307Z",
+      "checkedAt": "2026-12-04T09:49:28.281Z",
+      "lastSeen": "2026-12-04T09:49:28.281Z",
+      "verifiedAt": "2026-12-04T09:49:28.281Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
@@ -522,17 +522,17 @@
       "merchant": "Fnac",
       "condition": "neuf",
       "status": "to_verify",
-      "url": "https://www.fnac.com/Apple-MacBook-Pro-14-1-To-SSD-24-Go-RAM-Puce-M5-Pro-CPU-15-coeurs-GPU-16-coeurs-Argent/a21322704/w-4",
+      "url": "https://www.fnac.com/Apple-MacBook-Pro-14-1-To-SSD-24-Go-RAM-Puce-M5-Pro-CPU-15-coeurs-GPU-16-coeurs-Noir-sideral/a21322761/w-4",
       "sourceUrl": "https://www.fnac.com/SearchResult/ResultList.aspx?Search=macbook+pro+m5+pro",
       "source": "Fnac",
-      "title": "Apple MacBook Pro 14\" 1 To SSD 24 Go RAM Puce M5 Pro CPU 15 cœurs GPU 16 cœurs Argent MacBook - Apple 5 3 avis 5 Labo Fnac Revendez votre Mac pour",
-      "merchantUrl": "https://www.fnac.com/Apple-MacBook-Pro-14-1-To-SSD-24-Go-RAM-Puce-M5-Pro-CPU-15-coeurs-GPU-16-coeurs-Argent/a21322704/w-4",
+      "title": "Apple MacBook Pro 14\" 1 To SSD 24 Go RAM Puce M5 Pro CPU 15 cœurs GPU 16 cœurs Noir sidéral MacBook - Apple 5 15 avis 5 Labo Fnac 50% de remise sur le moins che",
+      "merchantUrl": "https://www.fnac.com/Apple-MacBook-Pro-14-1-To-SSD-24-Go-RAM-Puce-M5-Pro-CPU-15-coeurs-GPU-16-coeurs-Noir-sideral/a21322761/w-4",
       "listingInStock": true,
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-11-30T23:01:09.733Z",
-      "checkedAt": "2026-12-04T09:30:19.307Z",
-      "lastSeen": "2026-12-04T09:30:19.307Z",
+      "checkedAt": "2026-12-04T09:49:28.281Z",
+      "lastSeen": "2026-12-04T09:49:28.281Z",
       "note": null
     },
     {
@@ -624,9 +624,9 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-12-01T20:45:02.144Z",
-      "checkedAt": "2026-12-04T09:30:19.307Z",
+      "checkedAt": "2026-12-04T09:49:28.281Z",
       "lastSeen": "2026-12-02T09:50:41.344Z",
-      "verifiedAt": "2026-12-04T09:30:19.307Z",
+      "verifiedAt": "2026-12-04T09:49:28.281Z",
       "verifiedUrl": "https://www.ldlc.com/fiche/PB00742461.html",
       "verifyNote": "Vérifié en stock (fiche produit) à 2 472 €.",
       "note": "Vérifié en stock (fiche produit) à 2 472 €."
@@ -656,9 +656,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-12-01T21:23:31.348Z",
-      "checkedAt": "2026-12-04T09:30:19.307Z",
-      "lastSeen": "2026-12-04T09:30:19.307Z",
-      "verifiedAt": "2026-12-04T09:30:19.307Z",
+      "checkedAt": "2026-12-04T09:49:28.281Z",
+      "lastSeen": "2026-12-04T09:49:28.281Z",
+      "verifiedAt": "2026-12-04T09:49:28.281Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan."
     },
@@ -718,9 +718,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-12-01T21:23:31.348Z",
-      "checkedAt": "2026-12-04T09:30:19.307Z",
-      "lastSeen": "2026-12-04T09:30:19.307Z",
-      "verifiedAt": "2026-12-04T09:30:19.307Z",
+      "checkedAt": "2026-12-04T09:49:28.281Z",
+      "lastSeen": "2026-12-04T09:49:28.281Z",
+      "verifiedAt": "2026-12-04T09:49:28.281Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan."
     },
@@ -780,9 +780,9 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-12-02T10:09:52.104Z",
-      "checkedAt": "2026-12-04T09:30:19.307Z",
-      "lastSeen": "2026-12-04T09:30:19.307Z",
-      "verifiedAt": "2026-12-04T09:30:19.307Z",
+      "checkedAt": "2026-12-04T09:49:28.281Z",
+      "lastSeen": "2026-12-04T09:49:28.281Z",
+      "verifiedAt": "2026-12-04T09:49:28.281Z",
       "verifiedUrl": "https://www.ldlc.com/fiche/PB00742461.html",
       "verifyNote": "Vérifié en stock (fiche produit) à 2 472 €.",
       "note": "Vérifié en stock (fiche produit) à 2 472 €."
@@ -812,9 +812,9 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-12-02T14:38:24.435Z",
-      "checkedAt": "2026-12-04T09:30:19.307Z",
+      "checkedAt": "2026-12-04T09:49:28.281Z",
       "lastSeen": "2026-12-02T14:38:24.435Z",
-      "verifiedAt": "2026-12-04T09:30:19.307Z",
+      "verifiedAt": "2026-12-04T09:49:28.281Z",
       "verifiedUrl": "https://www.ldlc.com/fiche/PB00742461.html",
       "verifyNote": "Vérifié en stock (fiche produit) à 2 472 €.",
       "note": "Vérifié en stock (fiche produit) à 2 472 €."
