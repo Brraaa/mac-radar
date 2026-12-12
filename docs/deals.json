@@ -1,12 +1,12 @@
 {
-  "lastScan": "2026-12-11T08:15:31.476Z",
+  "lastScan": "2026-12-12T01:43:25.653Z",
   "summary": "3 offres dans le budget",
   "budget": 2600,
   "minRam": 24,
   "sources": {
     "Apple Reconditionné": {
       "ok": true,
-      "count": 54
+      "count": 51
     },
     "Dealabs": {
       "ok": true,
@@ -18,7 +18,7 @@
     },
     "Revendeurs": {
       "ok": true,
-      "count": 48
+      "count": 44
     }
   },
   "deals": [
@@ -43,13 +43,13 @@
       "temperature": null,
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "foundAt": "2026-11-23T14:55:13.773Z",
-      "checkedAt": "2026-12-11T08:15:31.476Z",
-      "lastSeen": "2026-12-11T08:15:31.476Z",
+      "checkedAt": "2026-12-12T01:43:25.653Z",
+      "lastSeen": "2026-12-12T01:43:25.653Z",
       "ramInferred": false,
       "merchantUrl": null,
       "listingInStock": false,
       "fromRetailer": false,
-      "verifiedAt": "2026-12-11T08:15:31.476Z",
+      "verifiedAt": "2026-12-12T01:43:25.653Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
     },
@@ -74,8 +74,8 @@
       "temperature": null,
       "note": null,
       "foundAt": "2026-11-23T14:55:13.773Z",
-      "checkedAt": "2026-12-11T08:15:31.476Z",
-      "lastSeen": "2026-12-11T08:15:31.476Z",
+      "checkedAt": "2026-12-12T01:43:25.653Z",
+      "lastSeen": "2026-12-12T01:43:25.653Z",
       "ramInferred": false,
       "merchantUrl": "https://www.ldlc.com/fiche/PB00729170.html",
       "listingInStock": true,
@@ -196,9 +196,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-24T22:44:37.679Z",
-      "checkedAt": "2026-12-11T08:15:31.476Z",
-      "lastSeen": "2026-12-11T08:15:31.476Z",
-      "verifiedAt": "2026-12-11T08:15:31.476Z",
+      "checkedAt": "2026-12-12T01:43:25.653Z",
+      "lastSeen": "2026-12-12T01:43:25.653Z",
+      "verifiedAt": "2026-12-12T01:43:25.653Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
@@ -218,18 +218,18 @@
       "merchant": "Apple Reconditionné",
       "condition": "reco-apple",
       "status": "active",
-      "url": "https://www.apple.com/fr/shop/product/fx2e3f/a/MacBook-Pro-14-pouces-reconditionn%C3%A9-avec-puce-Apple-M4-Pro-CPU-12-c%C5%93urs-et-GPU-16-c%C5%93urs-Argent",
+      "url": "https://www.apple.com/fr/shop/product/fx2h3f/a/MacBook-Pro-14-pouces-reconditionn%C3%A9-avec-puce-Apple-M4-Pro-CPU-12-c%C5%93urs-et-GPU-16-c%C5%93urs-Noir-sid%C3%A9ral",
       "sourceUrl": "https://www.apple.com/fr/shop/refurbished/mac/macbook-pro",
       "source": "Apple Reconditionné",
-      "title": "MacBook Pro 14 pouces reconditionné avec puce Apple M4 Pro, CPU 12 cœurs et GPU 16 cœurs - Argent",
+      "title": "MacBook Pro 14 pouces reconditionné avec puce Apple M4 Pro, CPU 12 cœurs et GPU 16 cœurs - Noir sidéral",
       "merchantUrl": null,
       "listingInStock": false,
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-26T18:20:21.799Z",
-      "checkedAt": "2026-12-11T08:15:31.476Z",
-      "lastSeen": "2026-12-11T08:15:31.476Z",
-      "verifiedAt": "2026-12-11T08:15:31.476Z",
+      "checkedAt": "2026-12-12T01:43:25.653Z",
+      "lastSeen": "2026-12-12T01:43:25.653Z",
+      "verifiedAt": "2026-12-12T01:43:25.653Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
@@ -258,9 +258,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-26T18:20:21.799Z",
-      "checkedAt": "2026-12-11T08:15:31.476Z",
-      "lastSeen": "2026-12-11T08:15:31.476Z",
-      "verifiedAt": "2026-12-11T08:15:31.476Z",
+      "checkedAt": "2026-12-12T01:43:25.653Z",
+      "lastSeen": "2026-12-12T01:43:25.653Z",
+      "verifiedAt": "2026-12-12T01:43:25.653Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
@@ -415,9 +415,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-12-01T21:23:31.348Z",
-      "checkedAt": "2026-12-11T08:15:31.476Z",
-      "lastSeen": "2026-12-11T08:15:31.476Z",
-      "verifiedAt": "2026-12-11T08:15:31.476Z",
+      "checkedAt": "2026-12-12T01:43:25.653Z",
+      "lastSeen": "2026-12-12T01:43:25.653Z",
+      "verifiedAt": "2026-12-12T01:43:25.653Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan."
     },
@@ -665,9 +665,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-12-10T01:47:18.179Z",
-      "checkedAt": "2026-12-11T08:15:31.476Z",
-      "lastSeen": "2026-12-11T08:15:31.476Z",
-      "verifiedAt": "2026-12-11T08:15:31.476Z",
+      "checkedAt": "2026-12-12T01:43:25.653Z",
+      "lastSeen": "2026-12-12T01:43:25.653Z",
+      "verifiedAt": "2026-12-12T01:43:25.653Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan."
     },
@@ -696,9 +696,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-12-10T01:47:18.179Z",
-      "checkedAt": "2026-12-11T08:15:31.476Z",
-      "lastSeen": "2026-12-11T08:15:31.476Z",
-      "verifiedAt": "2026-12-11T08:15:31.476Z",
+      "checkedAt": "2026-12-12T01:43:25.653Z",
+      "lastSeen": "2026-12-12T01:43:25.653Z",
+      "verifiedAt": "2026-12-12T01:43:25.653Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan."
     }
