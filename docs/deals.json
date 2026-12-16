@@ -1,12 +1,12 @@
 {
-  "lastScan": "2026-12-16T14:40:41.508Z",
+  "lastScan": "2026-12-16T22:23:13.607Z",
   "summary": "2 offres dans le budget",
   "budget": 2600,
   "minRam": 24,
   "sources": {
     "Apple Reconditionné": {
       "ok": true,
-      "count": 51
+      "count": 48
     },
     "Dealabs": {
       "ok": true,
@@ -18,7 +18,7 @@
     },
     "Revendeurs": {
       "ok": true,
-      "count": 31
+      "count": 0
     }
   },
   "deals": [
@@ -43,13 +43,13 @@
       "temperature": null,
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "foundAt": "2026-11-23T14:55:13.773Z",
-      "checkedAt": "2026-12-16T14:40:41.508Z",
-      "lastSeen": "2026-12-16T14:40:41.508Z",
+      "checkedAt": "2026-12-16T22:23:13.607Z",
+      "lastSeen": "2026-12-16T22:23:13.607Z",
       "ramInferred": false,
       "merchantUrl": null,
       "listingInStock": false,
       "fromRetailer": false,
-      "verifiedAt": "2026-12-16T14:40:41.508Z",
+      "verifiedAt": "2026-12-16T22:23:13.607Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
     },
@@ -135,9 +135,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-24T22:44:37.679Z",
-      "checkedAt": "2026-12-16T14:40:41.508Z",
-      "lastSeen": "2026-12-16T14:40:41.508Z",
-      "verifiedAt": "2026-12-16T14:40:41.508Z",
+      "checkedAt": "2026-12-16T22:23:13.607Z",
+      "lastSeen": "2026-12-16T22:23:13.607Z",
+      "verifiedAt": "2026-12-16T22:23:13.607Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
@@ -171,7 +171,7 @@
       "verifiedAt": "2026-12-16T03:13:39.186Z",
       "verifyNote": "N'est plus en vente sur l'Apple Store.",
       "note": "N'est plus en vente sur l'Apple Store.",
-      "prevStatus": "active"
+      "prevStatus": "expired"
     },
     {
       "id": "apple-reconditionne-m5pro-16-24-1to-2889",
@@ -197,12 +197,12 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-26T18:20:21.799Z",
-      "checkedAt": "2026-12-16T14:40:41.508Z",
-      "lastSeen": "2026-12-16T14:40:41.508Z",
-      "verifiedAt": "2026-12-16T14:40:41.508Z",
+      "checkedAt": "2026-12-16T22:23:13.607Z",
+      "lastSeen": "2026-12-16T22:23:13.607Z",
+      "verifiedAt": "2026-12-16T22:23:13.607Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
-      "prevStatus": "expired"
+      "prevStatus": "active"
     },
     {
       "prevStatus": "expired",
@@ -258,9 +258,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-12-01T21:23:31.348Z",
-      "checkedAt": "2026-12-16T14:40:41.508Z",
-      "lastSeen": "2026-12-16T14:40:41.508Z",
-      "verifiedAt": "2026-12-16T14:40:41.508Z",
+      "checkedAt": "2026-12-16T22:23:13.607Z",
+      "lastSeen": "2026-12-16T22:23:13.607Z",
+      "verifiedAt": "2026-12-16T22:23:13.607Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan."
     },
@@ -327,37 +327,6 @@
       "note": "N'est plus en vente sur l'Apple Store."
     },
     {
-      "prevStatus": "expired",
-      "id": "apple-reconditionne-m5pro-14-24-1to-2789",
-      "chip": "M5 Pro",
-      "gen": "M5",
-      "tier": "Pro",
-      "cpuGpu": "18/20",
-      "size": 14,
-      "ram": 24,
-      "ramInferred": false,
-      "storage": "1 To",
-      "price": 2789,
-      "oldPrice": null,
-      "merchant": "Apple Reconditionné",
-      "condition": "reco-apple",
-      "status": "expired",
-      "url": "https://www.apple.com/fr/shop/product/g1mh5f/a/MacBook-Pro-14-pouces-reconditionn%C3%A9-avec-puce-Apple-M5-Pro-CPU-18-c%C5%93urs-et-GPU-20-c%C5%93urs-%C3%A9cran-nano-textur%C3%A9-Argent",
-      "sourceUrl": "https://www.apple.com/fr/shop/browse/home/specialdeals/mac/macbook_pro",
-      "source": "Apple Reconditionné",
-      "title": "MacBook Pro 14 pouces reconditionné avec puce Apple M5 Pro, CPU 18 cœurs et GPU 20 cœurs, écran nano-texturé - Argent",
-      "merchantUrl": null,
-      "listingInStock": false,
-      "fromRetailer": false,
-      "temperature": null,
-      "foundAt": "2026-12-01T21:42:38.820Z",
-      "checkedAt": "2026-12-02T15:35:56.774Z",
-      "lastSeen": "2026-12-02T15:16:47.815Z",
-      "verifiedAt": "2026-12-02T15:16:47.815Z",
-      "verifyNote": "N'est plus en vente sur l'Apple Store.",
-      "note": "N'est plus en vente sur l'Apple Store."
-    },
-    {
       "prevStatus": "to_verify",
       "id": "ldlc-m4pro-14-24-1to-2472",
       "chip": "M4 Pro",
@@ -382,12 +351,12 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-12-02T10:09:52.104Z",
-      "checkedAt": "2026-12-16T14:40:41.508Z",
+      "checkedAt": "2026-12-16T22:23:13.607Z",
       "lastSeen": "2026-12-15T07:33:38.796Z",
       "verifiedAt": "2026-12-15T07:33:38.796Z",
       "verifiedUrl": "https://www.ldlc.com/fiche/PB00742461.html",
-      "verifyNote": "Non vérifiable automatiquement (la page ne correspond pas exactement au modèle) : pas de notification.",
-      "note": "Non vérifiable automatiquement (la page ne correspond pas exactement au modèle) : pas de notification."
+      "verifyNote": "Non vérifiable automatiquement (page injoignable (fetch failed)) : pas de notification.",
+      "note": "Non vérifiable automatiquement (page injoignable (fetch failed)) : pas de notification."
     },
     {
       "prevStatus": "expired",
@@ -507,9 +476,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-12-10T01:47:18.179Z",
-      "checkedAt": "2026-12-16T14:40:41.508Z",
-      "lastSeen": "2026-12-16T14:40:41.508Z",
-      "verifiedAt": "2026-12-16T14:40:41.508Z",
+      "checkedAt": "2026-12-16T22:23:13.607Z",
+      "lastSeen": "2026-12-16T22:23:13.607Z",
+      "verifiedAt": "2026-12-16T22:23:13.607Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan."
     }
