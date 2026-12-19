@@ -1,12 +1,12 @@
 {
-  "lastScan": "2026-12-19T09:53:46.380Z",
+  "lastScan": "2026-12-19T10:13:01.104Z",
   "summary": "2 offres dans le budget",
   "budget": 2600,
   "minRam": 24,
   "sources": {
     "Apple Reconditionné": {
       "ok": true,
-      "count": 48
+      "count": 47
     },
     "Dealabs": {
       "ok": true,
@@ -18,7 +18,7 @@
     },
     "Revendeurs": {
       "ok": true,
-      "count": 0
+      "count": 32
     }
   },
   "deals": [
@@ -43,13 +43,13 @@
       "temperature": null,
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "foundAt": "2026-11-23T14:55:13.773Z",
-      "checkedAt": "2026-12-19T09:53:46.380Z",
-      "lastSeen": "2026-12-19T09:53:46.380Z",
+      "checkedAt": "2026-12-19T10:13:01.104Z",
+      "lastSeen": "2026-12-19T10:13:01.104Z",
       "ramInferred": false,
       "merchantUrl": null,
       "listingInStock": false,
       "fromRetailer": false,
-      "verifiedAt": "2026-12-19T09:53:46.380Z",
+      "verifiedAt": "2026-12-19T10:13:01.104Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
     },
@@ -74,8 +74,8 @@
       "temperature": null,
       "note": null,
       "foundAt": "2026-11-23T14:55:13.773Z",
-      "checkedAt": "2026-12-19T09:34:20.243Z",
-      "lastSeen": "2026-12-19T09:34:20.243Z",
+      "checkedAt": "2026-12-19T10:13:01.104Z",
+      "lastSeen": "2026-12-19T10:13:01.104Z",
       "ramInferred": false,
       "merchantUrl": "https://www.ldlc.com/fiche/PB00729169.html",
       "listingInStock": true,
@@ -135,9 +135,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-24T22:44:37.679Z",
-      "checkedAt": "2026-12-19T09:53:46.380Z",
-      "lastSeen": "2026-12-19T09:53:46.380Z",
-      "verifiedAt": "2026-12-19T09:53:46.380Z",
+      "checkedAt": "2026-12-19T10:13:01.104Z",
+      "lastSeen": "2026-12-19T10:13:01.104Z",
+      "verifiedAt": "2026-12-19T10:13:01.104Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
@@ -197,9 +197,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-26T18:20:21.799Z",
-      "checkedAt": "2026-12-19T09:53:46.380Z",
-      "lastSeen": "2026-12-19T09:53:46.380Z",
-      "verifiedAt": "2026-12-19T09:53:46.380Z",
+      "checkedAt": "2026-12-19T10:13:01.104Z",
+      "lastSeen": "2026-12-19T10:13:01.104Z",
+      "verifiedAt": "2026-12-19T10:13:01.104Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
@@ -258,9 +258,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-12-01T21:23:31.348Z",
-      "checkedAt": "2026-12-19T09:53:46.380Z",
-      "lastSeen": "2026-12-19T09:53:46.380Z",
-      "verifiedAt": "2026-12-19T09:53:46.380Z",
+      "checkedAt": "2026-12-19T10:13:01.104Z",
+      "lastSeen": "2026-12-19T10:13:01.104Z",
+      "verifiedAt": "2026-12-19T10:13:01.104Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan."
     },
@@ -404,7 +404,7 @@
       "oldPrice": null,
       "merchant": "Apple Reconditionné",
       "condition": "reco-apple",
-      "status": "active",
+      "status": "expired",
       "url": "https://www.apple.com/fr/shop/product/g1ft4f/a/MacBook-Pro-16-pouces-reconditionn%C3%A9-avec-puce-Apple-M4-Pro-CPU-14-c%C5%93urs-GPU-20-c%C5%93urs-et-%C3%A9cran-nano-textur%C3%A9-Noir-sid%C3%A9ral",
       "sourceUrl": "https://www.apple.com/fr/shop/refurbished/mac/macbook-pro",
       "source": "Apple Reconditionné",
@@ -414,11 +414,11 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-12-10T01:47:18.179Z",
-      "checkedAt": "2026-12-19T09:53:46.380Z",
+      "checkedAt": "2026-12-19T10:13:01.104Z",
       "lastSeen": "2026-12-19T09:53:46.380Z",
       "verifiedAt": "2026-12-19T09:53:46.380Z",
-      "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
-      "note": "En vente sur l'Apple Store (reconditionné) au moment du scan."
+      "verifyNote": "N'est plus en vente sur l'Apple Store.",
+      "note": "N'est plus en vente sur l'Apple Store."
     }
   ]
 }
