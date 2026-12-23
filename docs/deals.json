@@ -1,12 +1,12 @@
 {
-  "lastScan": "2026-12-23T02:04:54.804Z",
+  "lastScan": "2026-12-23T02:24:19.994Z",
   "summary": "2 offres dans le budget",
   "budget": 2600,
   "minRam": 24,
   "sources": {
     "Apple Reconditionné": {
       "ok": true,
-      "count": 48
+      "count": 42
     },
     "Dealabs": {
       "ok": true,
@@ -18,7 +18,7 @@
     },
     "Revendeurs": {
       "ok": true,
-      "count": 47
+      "count": 0
     }
   },
   "deals": [
@@ -43,13 +43,13 @@
       "temperature": null,
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "foundAt": "2026-11-23T14:55:13.773Z",
-      "checkedAt": "2026-12-23T02:04:54.804Z",
-      "lastSeen": "2026-12-23T02:04:54.804Z",
+      "checkedAt": "2026-12-23T02:24:19.994Z",
+      "lastSeen": "2026-12-23T02:24:19.994Z",
       "ramInferred": false,
       "merchantUrl": null,
       "listingInStock": false,
       "fromRetailer": false,
-      "verifiedAt": "2026-12-23T02:04:54.804Z",
+      "verifiedAt": "2026-12-23T02:24:19.994Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
     },
@@ -126,18 +126,18 @@
       "merchant": "Apple Reconditionné",
       "condition": "reco-apple",
       "status": "active",
-      "url": "https://www.apple.com/fr/shop/product/fx2t3f/a/MacBook-Pro-16-pouces-reconditionn%C3%A9-avec-puce-Apple-M4-Pro-CPU-14-c%C5%93urs-et-GPU-20-c%C5%93urs-Argent",
+      "url": "https://www.apple.com/fr/shop/product/fx2x3f/a/macbook-pro-16-pouces-reconditionn%C3%A9-avec-puce-apple-m4-pro-cpu-14-c%C5%93urs-et-gpu-20-c%C5%93urs-noir-sid%C3%A9ral",
       "sourceUrl": "https://www.apple.com/fr/shop/refurbished/mac/macbook-pro",
       "source": "Apple Reconditionné",
-      "title": "MacBook Pro 16 pouces reconditionné avec puce Apple M4 Pro, CPU 14 cœurs et GPU 20 cœurs - Argent",
+      "title": "MacBook Pro 16 pouces reconditionné avec puce Apple M4 Pro, CPU 14 cœurs et GPU 20 cœurs - Noir sidéral",
       "merchantUrl": null,
       "listingInStock": false,
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-24T22:44:37.679Z",
-      "checkedAt": "2026-12-23T02:04:54.804Z",
-      "lastSeen": "2026-12-23T02:04:54.804Z",
-      "verifiedAt": "2026-12-23T02:04:54.804Z",
+      "checkedAt": "2026-12-23T02:24:19.994Z",
+      "lastSeen": "2026-12-23T02:24:19.994Z",
+      "verifiedAt": "2026-12-23T02:24:19.994Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
@@ -197,9 +197,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-26T18:20:21.799Z",
-      "checkedAt": "2026-12-23T02:04:54.804Z",
-      "lastSeen": "2026-12-23T02:04:54.804Z",
-      "verifiedAt": "2026-12-23T02:04:54.804Z",
+      "checkedAt": "2026-12-23T02:24:19.994Z",
+      "lastSeen": "2026-12-23T02:24:19.994Z",
+      "verifiedAt": "2026-12-23T02:24:19.994Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
@@ -258,9 +258,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-12-01T21:23:31.348Z",
-      "checkedAt": "2026-12-23T02:04:54.804Z",
-      "lastSeen": "2026-12-23T02:04:54.804Z",
-      "verifiedAt": "2026-12-23T02:04:54.804Z",
+      "checkedAt": "2026-12-23T02:24:19.994Z",
+      "lastSeen": "2026-12-23T02:24:19.994Z",
+      "verifiedAt": "2026-12-23T02:24:19.994Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan."
     },
@@ -328,7 +328,7 @@
       "note": "N'est plus en vente sur l'Apple Store."
     },
     {
-      "prevStatus": "expired",
+      "prevStatus": "active",
       "id": "apple-reconditionne-m4pro-16-24-1to-2919",
       "chip": "M4 Pro",
       "gen": "M4",
@@ -342,7 +342,7 @@
       "oldPrice": null,
       "merchant": "Apple Reconditionné",
       "condition": "reco-apple",
-      "status": "active",
+      "status": "expired",
       "url": "https://www.apple.com/fr/shop/product/g1ft4f/a/MacBook-Pro-16-pouces-reconditionn%C3%A9-avec-puce-Apple-M4-Pro-CPU-14-c%C5%93urs-GPU-20-c%C5%93urs-et-%C3%A9cran-nano-textur%C3%A9-Noir-sid%C3%A9ral",
       "sourceUrl": "https://www.apple.com/fr/shop/refurbished/mac/macbook-pro",
       "source": "Apple Reconditionné",
@@ -352,11 +352,11 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-12-10T01:47:18.179Z",
-      "checkedAt": "2026-12-23T02:04:54.804Z",
+      "checkedAt": "2026-12-23T02:24:19.994Z",
       "lastSeen": "2026-12-23T02:04:54.804Z",
       "verifiedAt": "2026-12-23T02:04:54.804Z",
-      "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
-      "note": "En vente sur l'Apple Store (reconditionné) au moment du scan."
+      "verifyNote": "N'est plus en vente sur l'Apple Store.",
+      "note": "N'est plus en vente sur l'Apple Store."
     }
   ]
 }
