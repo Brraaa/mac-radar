@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-25T02:15:00.781Z",
+  "lastScan": "2026-12-25T02:34:14.599Z",
   "summary": "1 offre dans le budget",
   "budget": 2600,
   "minRam": 24,
@@ -18,7 +18,7 @@
     },
     "Revendeurs": {
       "ok": true,
-      "count": 0
+      "count": 18
     }
   },
   "deals": [
@@ -43,13 +43,13 @@
       "temperature": null,
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "foundAt": "2026-11-23T14:55:13.773Z",
-      "checkedAt": "2026-12-25T02:15:00.781Z",
-      "lastSeen": "2026-12-25T02:15:00.781Z",
+      "checkedAt": "2026-12-25T02:34:14.599Z",
+      "lastSeen": "2026-12-25T02:34:14.599Z",
       "ramInferred": false,
       "merchantUrl": null,
       "listingInStock": false,
       "fromRetailer": false,
-      "verifiedAt": "2026-12-25T02:15:00.781Z",
+      "verifiedAt": "2026-12-25T02:34:14.599Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
     },
@@ -135,9 +135,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-24T22:44:37.679Z",
-      "checkedAt": "2026-12-25T02:15:00.781Z",
-      "lastSeen": "2026-12-25T02:15:00.781Z",
-      "verifiedAt": "2026-12-25T02:15:00.781Z",
+      "checkedAt": "2026-12-25T02:34:14.599Z",
+      "lastSeen": "2026-12-25T02:34:14.599Z",
+      "verifiedAt": "2026-12-25T02:34:14.599Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
@@ -197,9 +197,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-26T18:20:21.799Z",
-      "checkedAt": "2026-12-25T02:15:00.781Z",
-      "lastSeen": "2026-12-25T02:15:00.781Z",
-      "verifiedAt": "2026-12-25T02:15:00.781Z",
+      "checkedAt": "2026-12-25T02:34:14.599Z",
+      "lastSeen": "2026-12-25T02:34:14.599Z",
+      "verifiedAt": "2026-12-25T02:34:14.599Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
@@ -229,8 +229,8 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-11-30T23:01:09.733Z",
-      "checkedAt": "2026-12-25T01:55:35.566Z",
-      "lastSeen": "2026-12-25T01:55:35.566Z",
+      "checkedAt": "2026-12-25T02:34:14.599Z",
+      "lastSeen": "2026-12-25T02:34:14.599Z",
       "note": null
     },
     {
@@ -289,7 +289,7 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-12-02T10:09:52.104Z",
-      "checkedAt": "2026-12-25T02:15:00.781Z",
+      "checkedAt": "2026-12-25T02:34:14.599Z",
       "lastSeen": "2026-12-23T21:21:20.989Z",
       "verifiedAt": "2026-12-24T10:30:58.170Z",
       "verifiedUrl": "https://www.ldlc.com/fiche/PB00742461.html",
@@ -383,7 +383,7 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-12-23T21:40:32.547Z",
-      "checkedAt": "2026-12-25T02:15:00.781Z",
+      "checkedAt": "2026-12-25T02:34:14.599Z",
       "lastSeen": "2026-12-24T10:30:58.170Z",
       "verifiedAt": "2026-12-24T10:30:58.170Z",
       "verifiedUrl": "https://www.ldlc.com/fiche/PB00742461.html",
