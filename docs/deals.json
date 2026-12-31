@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-31T03:39:09.895Z",
+  "lastScan": "2026-12-31T03:58:23.438Z",
   "summary": "2 offres dans le budget",
   "budget": 2600,
   "minRam": 24,
@@ -18,7 +18,7 @@
     },
     "Revendeurs": {
       "ok": true,
-      "count": 44
+      "count": 42
     }
   },
   "deals": [
@@ -43,13 +43,13 @@
       "temperature": null,
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "foundAt": "2026-11-23T14:55:13.773Z",
-      "checkedAt": "2026-12-31T03:39:09.895Z",
-      "lastSeen": "2026-12-31T03:39:09.895Z",
+      "checkedAt": "2026-12-31T03:58:23.438Z",
+      "lastSeen": "2026-12-31T03:58:23.438Z",
       "ramInferred": false,
       "merchantUrl": null,
       "listingInStock": false,
       "fromRetailer": false,
-      "verifiedAt": "2026-12-31T03:39:09.895Z",
+      "verifiedAt": "2026-12-31T03:58:23.438Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
     },
@@ -74,8 +74,8 @@
       "temperature": null,
       "note": null,
       "foundAt": "2026-11-23T14:55:13.773Z",
-      "checkedAt": "2026-12-31T03:39:09.895Z",
-      "lastSeen": "2026-12-31T03:39:09.895Z",
+      "checkedAt": "2026-12-31T03:58:23.438Z",
+      "lastSeen": "2026-12-31T03:58:23.438Z",
       "ramInferred": false,
       "merchantUrl": "https://www.ldlc.com/fiche/PB00729170.html",
       "listingInStock": true,
@@ -135,9 +135,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-24T22:44:37.679Z",
-      "checkedAt": "2026-12-31T03:39:09.895Z",
-      "lastSeen": "2026-12-31T03:39:09.895Z",
-      "verifiedAt": "2026-12-31T03:39:09.895Z",
+      "checkedAt": "2026-12-31T03:58:23.438Z",
+      "lastSeen": "2026-12-31T03:58:23.438Z",
+      "verifiedAt": "2026-12-31T03:58:23.438Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
@@ -166,9 +166,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-11-26T18:20:21.799Z",
-      "checkedAt": "2026-12-31T03:39:09.895Z",
-      "lastSeen": "2026-12-31T03:39:09.895Z",
-      "verifiedAt": "2026-12-31T03:39:09.895Z",
+      "checkedAt": "2026-12-31T03:58:23.438Z",
+      "lastSeen": "2026-12-31T03:58:23.438Z",
+      "verifiedAt": "2026-12-31T03:58:23.438Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "prevStatus": "active"
@@ -185,7 +185,7 @@
       "ramInferred": false,
       "storage": "1 To",
       "price": 2899,
-      "oldPrice": 3169.51,
+      "oldPrice": 3171.28,
       "merchant": "Fnac",
       "condition": "neuf",
       "status": "to_verify",
@@ -198,8 +198,8 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-11-30T23:01:09.733Z",
-      "checkedAt": "2026-12-31T03:39:09.895Z",
-      "lastSeen": "2026-12-31T03:39:09.895Z",
+      "checkedAt": "2026-12-31T03:58:23.438Z",
+      "lastSeen": "2026-12-31T03:58:23.438Z",
       "note": null
     },
     {
@@ -227,9 +227,9 @@
       "fromRetailer": false,
       "temperature": null,
       "foundAt": "2026-12-01T21:23:31.348Z",
-      "checkedAt": "2026-12-31T03:39:09.895Z",
-      "lastSeen": "2026-12-31T03:39:09.895Z",
-      "verifiedAt": "2026-12-31T03:39:09.895Z",
+      "checkedAt": "2026-12-31T03:58:23.438Z",
+      "lastSeen": "2026-12-31T03:58:23.438Z",
+      "verifiedAt": "2026-12-31T03:58:23.438Z",
       "verifyNote": "En vente sur l'Apple Store (reconditionné) au moment du scan.",
       "note": "En vente sur l'Apple Store (reconditionné) au moment du scan."
     },
@@ -321,7 +321,7 @@
       "fromRetailer": true,
       "temperature": null,
       "foundAt": "2026-12-23T21:40:32.547Z",
-      "checkedAt": "2026-12-31T03:39:09.895Z",
+      "checkedAt": "2026-12-31T03:58:23.438Z",
       "lastSeen": "2026-12-30T09:58:33.005Z",
       "verifiedAt": "2026-12-30T09:58:33.005Z",
       "verifiedUrl": "https://www.ldlc.com/fiche/PB00742461.html",
